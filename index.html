@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.7/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flickity/3.0.0/flickity.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+    <title>FoodBazar-online Genral Store</title>
+</head>
+
+<body>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvascart" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="order-md-last">
+                <h4 class="d-flex justify-content-center align-item-center mb-3">
+                    <span class="text-warning">Your Cart</span>
+                    <span class="badge bg-warning rounded-pill ms-3">3</span>
+                </h4>
+                <ul class="list-group mb-3">
+                    <li class="list-group-item d-flex justify-content-between lh-sm">
+                        <div>
+                            <h6 class="my-0">Amul paneer</h6>
+                            <small class="text-body-secondary">Amul Masala Paneer</small>
+                        </div>
+                        <span class="text-body-secondary">₹120</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between lh-sm">
+                        <div>
+                            <h6 class="my-0">Safal Pees</h6>
+                            <small class="text-body-secondary">Safal Frozen Pees</small>
+                        </div>
+                        <span class="text-body-secondary">₹80</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between lh-sm">
+                        <div>
+                            <h6 class="my-0">Kissan Ketchup</h6>
+                            <small class="text-body-secondary">Kissan Ketchup pouch</small>
+                        </div>
+                        <span class="text-body-secondary">₹150</span>
+                    </li>
+                    <li class="list-group-item d-flex justify-content-between lh-sm">
+                        <span>Total (₹)</span>
+                        <strong>₹350</strong>
+                    </li>
+                </ul>
+                <button type="submit" class="btn btn-warning btn-lg w-100">Continue to checkout</button>
+            </div>
+        </div>
+    </div>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvassearch" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="order-md-last">
+                <h4 class="d-flex justify-content-center align-item-center mb-3">
+                    <span class="text-primary">Search</span>
+                </h4>
+                <form class="d-flex mt-3 gap-0">
+                    <div class="input-group mb-3">
+                        <input type="text" class="form-control" placeholder="What are you looking for?"
+                            aria-label="Recipient’s username" aria-describedby="basic-addon2">
+                        <button type="button" class="btn btn-dark">Search</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <!-- ========== Start header ========== -->
+    <header>
+        <div class="container-fluid">
+            <div class="row py-3 border-bottom">
+                <div class="col-lg-3 col-sm-4 text-center text-sm-start">
+                    <a href="index.html" title="logo">
+                        <img src="images/logo.png" alt="" class="img-fluid">
+                    </a>
+                </div>
+                <div class="col-lg-5 col-sm-4 offset-2 offset-md-0 d-none d-lg-block">
+                    <div class="row search-bar bg-light p-2 my-2 rounded-4">
+                        <div class="col-md-4 d-none d-md-block">
+                            <select name="cat" id="cat" title="cat" class="form-select border-0 bg-transparent">
+                                <option value="">All Catagories</option>
+                                <option value="">Grocery</option>
+                                <option value="">Drinks</option>
+                                <option value="">Bakery</option>
+                            </select>
+                        </div>
+                        <div class="col-md-7 col-11">
+                            <form>
+                                <input type="text" class="form-control border-0 bg-transparent"
+                                    placeholder="Search for more than 2000 products">
+                            </form>
+                        </div>
+                        <div class="col-1">
+                            <i class="fa fa-search"></i>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="col-lg-4 col-sm-88 d-flex justify-content-end align-item-center gap-5 mt-4 mt-sm-0 justify-content-center justify-content-sm-center">
+                    <div class="text-end d-none d-xl-block">
+                        <span class="fs-6 text-muted">For Support</span>
+                        <h5>+91 9828604711</h5>
+                    </div>
+                    <ul class="d-flex  justify-content-end list-unstyled m-0">
+                        <li>
+                            <a href="#" title="User" class="rounded-circle bg-light p-2 mx-1">
+                                <i class="fa fa-user text-muted"></i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" title="Wish" class="rounded-circle bg-light p-2 mx-1">
+                                <i class="fa fa-heart text-muted"></i>
+                            </a>
+                        </li>
+                        <li class="d-lg-none">
+                            <a href="#" title="Cart" class="rounded-circle bg-light p-2 mx-1" data-bs-toggle="offcanvas"
+                                data-bs-target="#offcanvassearch">
+                                <i class="fa fa-search text-muted"></i>
+                            </a>
+                        </li>
+                    </ul>
+                    <div class="cart text-end d-none d-lg-block dropdown">
+                        <button type="button" class="border-0 bg-transparent d-flex flex-column gap-2 lh-1"
+                            data-bs-toggle="offcanvas" data-bs-target="#offcanvascart">
+                            <span class="fs-6 text-muted dropdown-toggle">Your Cart</span>
+                            <span class="cart-total fs-5 fw-bold">₹350</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container-fluid">
+            <div class="d-flex justify-content-center justify-content-sm-between align-items-center">
+                <nav class="navbar navbar-expand-lg d-flex">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#offcanvasnavbar" title="toggle">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasnavbar"
+                        aria-labelledby="offcanvasExampleLabel">
+                        <div class="offcanvas-header">
+                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
+                                aria-label="Close"></button>
+                        </div>
+                        <div class="offcanvas-body">
+                            <select name="cat1" id="cat1" title="cat1" class="form-select border-0 ms-5 m-0 me-0">
+                                <option value="">Shop by Dapartment</option>
+                                <option value="">Grocery</option>
+                                <option value="">Drinks</option>
+                                <option value="">Bakery</option>
+                            </select>
+                            <ul class="navbar-nav list-inline list-unstyled d-flex gap-md-3 mb-0 ms-5">
+                                <li class="list-inline-item active">
+                                    <a href="#" class="nav-link fw-bold">Women</a>
+                                </li>
+                                <li class="list-inline-item active">
+                                    <a href="#" class="nav-link fw-bold">Men</a>
+                                </li>
+                                <li class="list-inline-item active">
+                                    <a href="#" class="nav-link fw-bold">Kids</a>
+                                </li>
+                                <li class="list-inline-item active">
+                                    <a href="#" class="nav-link fw-bold">Tools</a>
+                                </li>
+                                <li class="list-inline-item active">
+                                    <a href="#" class="nav-link fw-bold">Brand</a>
+                                </li>
+                                <li class="list-inline-item active">
+                                    <a href="#" class="nav-link fw-bold">Sale</a>
+                                </li>
+                                <li class="list-inline-item active">
+                                    <a href="#" class="nav-link fw-bold">Blog</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </nav>
+                <div class="d-none d-lg-block">
+                    <a href="" class="nav-link">
+                        <img src="images/gift.svg" alt="">
+                        <strong class="ms-2 text-dark ">GET FREE GIFT</strong>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- ========== End header ========== -->
+     <!-- ========== Start ADV section ========== -->
+      <section id="asv" class="py-5">
+        <div class="container-fluid">
+            <div class="row">
+                
+            </div>
+        </div>
+      </section>
+     <!-- ========== End ADV section ========== -->
+     
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.7/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/flickity/3.0.0/flickity.pkgd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/noframework.waypoints.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.4.1/jquery.easing.min.js"></script>
+</body>
+
+</html>
